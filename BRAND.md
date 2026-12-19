@@ -1,8 +1,6 @@
 # The SeedLife (lonunjie) mark
 
-The mark is a thick ring cut open on the right so that it reads as a **C**. Every part of it carries meaning. The files are
-`public/images/lonunjie-icon.svg` (black), `lonunjie-icon-ink.svg`, `public/img/mark.svg` and `public/img/favicon.svg`; they
-all share the same drawn path.
+The mark is a thick ring cut open on the right so that it reads as a **C**. Every part of it carries meaning. The files are listed under "Exact construction" below.
 
 ## What it means
 
@@ -14,12 +12,28 @@ all share the same drawn path.
   joined to four others (as in diamond or methane). The ring is turned so the opening faces right and the shape reads as
   a **C**, for carbon: the basis of life on Earth, all life as we still know it.
 - **The proportions** of the ring are 5 : 3 : 2 (outer radius : inner radius : ring width). 2, 3 and 5 are consecutive
-  Fibonacci numbers, the numbers that turn up in living growth (seed heads, pine cones, leaf spirals), and their ratios
-  are the closest small-number steps toward the golden ratio φ ≈ 1.618.
+  Fibonacci numbers, and their ratios are the closest small-number steps toward the golden ratio φ ≈ 1.618.
+
+### Why Fibonacci
+
+The Fibonacci pattern and the golden ratio it approaches are seen all across the universe, big and small, living and
+lifeless alike: in the seed heads, pine cones and leaf spirals of plants, and also in lifeless matter, such as
+quasicrystals, whose atoms are arranged in Fibonacci-like order, and the energy levels of a magnetic crystal measured in
+2010 (cobalt niobate), two of which stand in the golden ratio. It is part of the foundation of the physics of this
+universe, the universe where life was buildable. So the ring's proportions point to the ground that life stands on, and
+the cut points to life itself (carbon).
+
+## Colour
+
+The SeedLife mark is **always black and white**. It is the basis of every project that springs from SeedLife, so it stays
+plain. Each child project's logo (OM included) starts its design in black and white too, and is then delivered in colour.
+Those colours may change over time; the black-and-white form stays the reference.
 
 ## Measured geometry (checked 2026-12-19)
 
-Measured from the path in `public/images/lonunjie-icon.svg` (1200 × 1200 canvas) by sampling every curve segment:
+The original Inkscape source (`lonunjie-icon-ink.svg` before 2026-12-19) built the ring from two circles of radius
+132.292 and 79.375 mm-units on a 317.5 canvas, which is exactly 500 and 300 on a 1200 canvas: 5 : 3 by construction. The
+traced path in `public/images/lonunjie-icon.svg` (also before 2026-12-19) was then measured by sampling every curve segment:
 
 | Quantity | Measured | Ideal |
 |---|---|---|
@@ -51,8 +65,11 @@ wedge of 109.47° centred on the rightward horizontal (54.74° above and below i
 </svg>
 ```
 
-The current files are a trace of an earlier drawing and match this construction to within about one unit in 1200, apart
-from the slightly softened corners where the cut meets the ring.
+Since 2026-12-19 every file on the site uses this exact construction: `public/images/lonunjie-icon.svg`,
+`lonunjie-icon-ink.svg`, `public/img/mark.svg`, `public/img/favicon.svg`, the C in both banner SVGs, and the PNG and JPEG
+renders (`lonunjie-icon.png`, `lonunjie-icon-circle.png`, `logo.jpg`, `apple-touch-icon.png`, `favicon-32.png`, `og.png`,
+`lonunjie-banner-c.png`), each at its old size and position. The old trace differed by about one unit in 1200, with softened
+corners where the cut meets the ring.
 
 ## Other file
 
